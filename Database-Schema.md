@@ -1,4 +1,5 @@
 # User
+https://github.com/rmcreyes/cpen391-backend/blob/main/models/user.js
 ```js
 const userSchema = new Schema(
   {
@@ -18,6 +19,7 @@ const userSchema = new Schema(
 ```
 
 # Car
+https://github.com/rmcreyes/cpen391-backend/blob/main/models/car.js
 ```js
 const carSchema = new Schema(
   {
